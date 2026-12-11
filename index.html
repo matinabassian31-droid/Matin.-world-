@@ -1,0 +1,62 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MATIN'S WORLD</title>
+<style>
+*{box-sizing:border-box}
+body{
+margin:0;min-height:100vh;display:grid;place-items:center;
+background:radial-gradient(circle at top,#401015,#090909 65%);
+font-family:Tahoma,Arial;color:white;padding:20px
+}
+.card{
+width:100%;max-width:380px;background:#171719;
+border:1px solid #612127;border-radius:22px;
+padding:30px;box-shadow:0 15px 60px #000
+}
+h1{text-align:center;letter-spacing:2px;color:#ff343f}
+p{text-align:center;color:#aaa}
+.gloves{font-size:65px;text-align:center;margin:15px}
+label{display:block;margin:18px 0 8px}
+input{
+width:100%;padding:14px;border:1px solid #444;
+border-radius:10px;background:#101012;color:white;
+font-size:15px
+}
+button{
+width:100%;margin-top:22px;padding:14px;
+border:0;border-radius:10px;background:#d8202d;
+color:white;font-size:16px;font-weight:bold;cursor:pointer
+}
+button:hover{background:#ff3542}
+#message{text-align:center;color:#ff6871;margin-top:18px}
+footer{text-align:center;color:#777;font-size:11px;margin-top:25px}
+</style>
+</head>
+<body>
+<div class="card">
+<div class="gloves">🥊</div>
+<h1>MATIN'S WORLD</h1>
+<p>NO FEAR. NO LIMITS.</p>
+<label>نام کاربری</label>
+<input id="user" placeholder="Matin">
+<label>رمز ورود</label>
+<input id="pass" type="password" placeholder="Password">
+<button onclick="login()">ورود به قلمرو</button>
+<div id="message"></div>
+<footer>BOXER • STUDENT • DREAMER</footer>
+</div>
+<script>
+function login(){
+const u=document.getElementById('user').value.trim();
+const p=document.getElementById('pass').value;
+document.getElementById('message').textContent =
+u && p ? 'خوش اومدی '+u+' ❤️ (نسخه نمایشی)' :
+'نام کاربری و رمز رو وارد کن!';
+}
+</script>
+</body>
+</html>
